@@ -1,0 +1,6 @@
+streamlit
+mcp
+ollama
+python-dotenv
+duckduckgo-search
+pandas
